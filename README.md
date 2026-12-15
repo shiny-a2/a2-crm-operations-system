@@ -6,6 +6,10 @@ Public-safe architecture case study for a WordPress-based CRM/customer operation
 
 This repository documents architecture and representative samples only. It does not contain production customer data, provider credentials, messages, phone numbers, or private workflow logic.
 
+## CRM reporting preview
+
+A new offline check separates purchases during a reporting period from the share of newly opened opportunities that convert. This lets a sales team compare acquisition results without counting repeat orders as additional wins. [Test coverage and limits](CHANGELOG.md).
+
 ## Latest storefront update
 
 The live club promotion now waits until a visitor follows an ordinary internal link before opening on the destination page. Its offer control remains available on arrival, and automatic opening is excluded from cart, checkout and account pages. The private release was checked on a public category-to-product flow at mobile and desktop widths in light and dark themes; no lead was submitted. See the [release note](CHANGELOG.md).

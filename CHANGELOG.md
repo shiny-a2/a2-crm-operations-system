@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 — Opportunity conversion preview
+
+Ten synthetic checks cover cohort timing, repeat purchases, competitor outcomes, reversed orders, incomplete observation periods and inconsistent data. Reports can distinguish a measured zero from a rate that is still unavailable. The reference calculation runs offline. Integration with customer-facing reports remains pending.
+
 ## 2026-11-24 — Sales lead assignment
 
 New sales leads rotate among available operators. Returning contacts keep their assigned operator, and each new assignment produces one notification for its owner. Support conversations can follow a different department roster.
