@@ -6,6 +6,10 @@ Public-safe architecture case study for a WordPress-based CRM/customer operation
 
 This repository documents architecture and representative samples only. It does not contain production customer data, provider credentials, messages, phone numbers, or private workflow logic.
 
+## Independent opportunity preview
+
+A shared contact method can belong to more than one sales conversation. The offline preview keeps each opportunity’s owner, stage and due date separate and records deliberate customer links. [Test coverage](CHANGELOG.md).
+
 ## CRM save feedback preview
 
 A local trial checks that task and opportunity edits report success only after the change is committed. It also tests retries and conflicting edits so users can tell when their work needs attention. [Validation scope](CHANGELOG.md).

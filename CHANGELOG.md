@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — Independent sales opportunities
+
+A local preview keeps opportunities separate even when they share a contact method or a reviewed customer. A conflicting edit returns the latest revision and changed fields. Explicit customer links and corrections retain their history.
+
+Nine synthetic checks cover independent records, competing edits, saved history and rollback. The preview has no live customer data or production integration.
+
 ## 2026-12-16 — Reliable save feedback preview
 
 The CRM development candidate distinguishes a confirmed save from a failed or conflicting edit. Partial edits preserve unrelated fields. Repeating a request with the same operation key avoids duplicate records, and unchanged stages produce no extra notification.
