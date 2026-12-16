@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — Reliable save feedback preview
+
+The CRM development candidate distinguishes a confirmed save from a failed or conflicting edit. Partial edits preserve unrelated fields. Repeating a request with the same operation key avoids duplicate records, and unchanged stages produce no extra notification.
+
+Local tests used a disposable database, independent clients and simulated notifications. They covered interrupted saves, competing edits and repeated submissions. Live forms and provider delivery remain outside this preview.
+
 ## 2026-12-16 — Response and consultation rate preview
 
 Offline reporting checks now count each eligible request once, including chat requests without a phone number. Consultation conversion counts a completed consultation once even when multiple orders follow. These checks help managers distinguish a measured zero from an unavailable rate.
