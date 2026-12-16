@@ -8,7 +8,9 @@ This repository documents architecture and representative samples only. It does 
 
 ## CRM reporting preview
 
-A new offline check separates purchases during a reporting period from the share of newly opened opportunities that convert. This lets a sales team compare acquisition results without counting repeat orders as additional wins. [Test coverage and limits](CHANGELOG.md).
+The offline preview measures the first human response separately from later follow-ups. This keeps a second contact from making an earlier reply look late.
+
+A second check separates purchases during a reporting period from the share of newly opened opportunities that convert. This lets a sales team compare acquisition results without counting repeat orders as additional wins. [Test coverage and limits](CHANGELOG.md).
 
 ## Latest storefront update
 

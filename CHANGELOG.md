@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — First-response timing preview
+
+An offline CRM check now distinguishes attempted outreach, a human response and later follow-ups. A later call preserves the original response time. Automated acknowledgements and unanswered attempts leave the response clock open.
+
+Ten synthetic tests cover deadline boundaries, delayed records, time-zone conversion, repeated records and independent requests. Live channel mapping and report integration remain pending.
+
 ## 2026-12-16 — Opportunity conversion preview
 
 Ten synthetic checks cover cohort timing, repeat purchases, competitor outcomes, reversed orders, incomplete observation periods and inconsistent data. Reports can distinguish a measured zero from a rate that is still unavailable. The reference calculation runs offline. Integration with customer-facing reports remains pending.
