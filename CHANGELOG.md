@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-16 — Response and consultation rate preview
+
+Offline reporting checks now count each eligible request once, including chat requests without a phone number. Consultation conversion counts a completed consultation once even when multiple orders follow. These checks help managers distinguish a measured zero from an unavailable rate.
+
+Eleven synthetic tests cover channel totals, repeated activity, observation windows and interrupted reads. Incomplete snapshots withhold new figures. Live data connections and dashboard presentation remain pending.
+
 ## 2026-12-16 — First-response timing preview
 
 An offline CRM check now distinguishes attempted outreach, a human response and later follow-ups. A later call preserves the original response time. Automated acknowledgements and unanswered attempts leave the response clock open.

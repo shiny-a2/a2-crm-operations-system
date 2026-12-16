@@ -8,6 +8,8 @@ This repository documents architecture and representative samples only. It does 
 
 ## CRM reporting preview
 
+The response and consultation rate preview uses the same group for each percentage and its supporting records. Incomplete inputs keep a partial report from appearing complete.
+
 The offline preview measures the first human response separately from later follow-ups. This keeps a second contact from making an earlier reply look late.
 
 A second check separates purchases during a reporting period from the share of newly opened opportunities that convert. This lets a sales team compare acquisition results without counting repeat orders as additional wins. [Test coverage and limits](CHANGELOG.md).
