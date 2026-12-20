@@ -6,6 +6,10 @@ Public-safe architecture case study for a WordPress-based CRM/customer operation
 
 This repository documents architecture and representative samples only. It does not contain production customer data, provider credentials, messages, phone numbers, or private workflow logic.
 
+## Follow-up history preview
+
+Managers can compare what was known at two reporting dates. For example, a reply received late can change the next response-time report without rewriting the previous one. The preview uses synthetic records only.
+
 ## Independent opportunity preview
 
 A shared contact method can belong to more than one sales conversation. The offline preview keeps each opportunity’s owner, stage and due date separate and records deliberate customer links. [Test coverage](CHANGELOG.md).

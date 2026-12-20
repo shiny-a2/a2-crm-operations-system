@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-20 — Historical follow-up reports
+
+The offline preview records assignments, contacts and promises. Repeated deliveries count once. Late replies and corrected deadlines can update subsequent reports while earlier reports remain reproducible.
+
+Synthetic tests covered retries after restart, local midnight and corrections. Live dashboards and sales attribution are still outside this preview.
+
 ## 2026-12-16 — Independent sales opportunities
 
 A local preview keeps opportunities separate even when they share a contact method or a reviewed customer. A conflicting edit returns the latest revision and changed fields. Explicit customer links and corrections retain their history.
