@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 — Persian note review preview
+
+A synthetic browser preview lets staff edit or discard a proposed note while preserving typed text. Only the existing save button submits it. Local Chrome and WebKit checks covered cancellation, access loss, errors and manual confirmation. Speech accuracy and production deployment remain unverified.
+
 ## 2026-12-20 — Historical follow-up reports
 
 The offline preview records assignments, contacts and promises. Repeated deliveries count once. Late replies and corrected deadlines can update subsequent reports while earlier reports remain reproducible.
